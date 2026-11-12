@@ -69,11 +69,22 @@ def _cell(text: str) -> str:
 _TYPES = {"STR": "TEXT", "STRING": "TEXT", "INT": "INTEGER", "BOOL": "BOOLEAN"}
 
 
+def _type_name(p: Any) -> str:
+    if getattr(p, "type", None) is not None:  # click, and typer < 0.29
+        return p.type.name or "TEXT"
+    # typer >= 0.29 drops click's types for its own descriptors: bare_type() is the
+    # annotation ("int", "Path", "list[str]"); a repeatable option shows its element type
+    name = re.sub(r"^list\[(.*)\]$", r"\1", p.bare_type())
+    if name == "int" and (p.min is not None or p.max is not None):
+        name = "int range"
+    return name
+
+
 def _value(p: Any) -> str:
     if _is_option(p) and (p.is_flag or p.count):
         return ""
     # word by word: IntRange is "integer range" in click, "int range" in typer's copy
-    words = (p.type.name or "TEXT").upper().split()
+    words = _type_name(p).upper().split()
     return f"`{' '.join(_TYPES.get(w, w) for w in words)}`"
 
 
@@ -111,7 +122,7 @@ def _params(cmd: Any) -> list[str]:
         out += ["| Argument | Value | Description |", "|---|---|---|"]
         for a in args:
             req = "" if a.required else " (optional)"
-            out.append(f"| `{a.human_readable_name.upper()}` | {_value(a)} | {_help(a)}{req} |")
+            out.append(f"| `{(a.metavar or a.name).upper()}` | {_value(a)} | {_help(a)}{req} |")
         out.append("")
     if opts:
         out += ["| Option | Value | Default | Description |", "|---|---|---|---|"]
