@@ -1,3 +1,95 @@
+/* ── MOSAIC · sumi family identity · Nami, komakai (the great wave in tiles) ──
+   Washi and night tokens from the family; Bero-ai (Prussian blue) for actions,
+   links and the seal. The nine woods of the wave live only in the SVGs. */
+
+:root {
+  --vp-font-family-base: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --mosaic-font-display: 'Shippori Mincho', 'Hiragino Mincho ProN', serif;
+
+  --vp-c-bg: #f3ede1;
+  --vp-c-bg-alt: #ebe3d3;
+  --vp-c-bg-soft: #f7f2e8;
+  --vp-c-bg-elv: #f7f2e8;
+  --vp-c-divider: #ddd4c3;
+  --vp-c-gutter: #ddd4c3;
+  --vp-c-border: #6f6a62;
+  --vp-c-text-1: #1d1b18;
+  --vp-c-text-2: #5f5a52;
+  --vp-c-text-3: #6f6a62;
+
+  --vp-c-brand-1: #1a4580;   /* links, active nav: 8.5:1 on washi */
+  --vp-c-brand-2: #17407a;
+  --vp-c-brand-3: #1d4f91;   /* primary button, seal: white text 8.1:1 */
+  --vp-c-brand-soft: rgba(29, 79, 145, 0.14);
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-hover-text: #ffffff;
+  --vp-button-brand-active-text: #ffffff;
+  --vp-button-brand-hover-bg: #17407a;
+  --vp-button-brand-active-bg: #133566;
+
+  --vp-home-hero-name-color: #1d4f91;
+  --vp-home-hero-image-background-image: none;
+  --vp-home-hero-image-filter: none;
+  --vp-c-focus-ring: #1d1b18;
+}
+
+.dark {
+  --vp-c-bg: #0a0f18;
+  --vp-c-bg-alt: #070b12;
+  --vp-c-bg-soft: #111826;
+  --vp-c-bg-elv: #111826;
+  --vp-c-divider: #1e2838;
+  --vp-c-gutter: #1e2838;
+  --vp-c-border: #8592a6;
+  --vp-c-text-1: #e6ecf5;
+  --vp-c-text-2: #a3afc2;
+  --vp-c-text-3: #8592a6;
+
+  --vp-c-brand-1: #93bfff;   /* links: 9.4:1 on the night cards */
+  --vp-c-brand-2: #7fb2ff;
+  --vp-c-brand-3: #6fa8ff;   /* primary button: slate text 8.0:1 */
+  --vp-c-brand-soft: rgba(111, 168, 255, 0.16);
+  --vp-button-brand-text: #0a0f18;
+  --vp-button-brand-hover-text: #0a0f18;
+  --vp-button-brand-active-text: #0a0f18;
+  --vp-button-brand-hover-bg: #8ab8ff;
+  --vp-button-brand-active-bg: #a3c6ff;
+
+  --vp-home-hero-name-color: #6fa8ff;
+  --vp-c-focus-ring: #93bfff;
+}
+
+/* the name, in the family display face, always in capitals */
+.VPHero .name,
+.VPNavBarTitle .title {
+  font-family: var(--mosaic-font-display);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+.VPHero .name .clip { background: none; -webkit-text-fill-color: var(--vp-home-hero-name-color); }
+
+/* the wave: no glow, no shadow behind it; full print from 256 px */
+.VPHero .image-container { transform: none; }
+.VPHero .image-src { max-width: 440px; max-height: 440px; }
+@media (max-width: 960px) { .VPHero .image-src { max-width: 300px; max-height: 300px; } }
+
+/* nav: the five-cell silhouette */
+.VPNavBarTitle .logo { height: 32px; width: 32px; }
+
+/* feature icons: the tile pack on a raised square */
+.VPFeature .icon {
+  width: 52px; height: 52px;
+  background-color: var(--vp-c-bg-alt);
+  border-radius: 8px;
+}
+.VPFeature .icon img { width: 38px; height: 38px; }
+
+/* keyboard focus: solid 2px ring with a 2px gap of ground */
+:focus-visible { outline: 2px solid var(--vp-c-focus-ring); outline-offset: 2px; }
+
+/* ── MOSAIC rules from here on are the site's own, unchanged ── */
+
 .light-only { display: block; }
 .dark-only  { display: none;  }
 

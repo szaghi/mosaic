@@ -2,8 +2,8 @@
 title: About
 ---
 
-<img src="/mosaic-logo-alpha-black.png" alt="MOSAIC logo" width="420" class="light-only">
-<img src="/mosaic-logo-alpha-white.png" alt="MOSAIC logo" width="420" class="dark-only">
+<img src="/mosaic-logo.svg" alt="MOSAIC, the great wave after Hokusai laid in tiles" width="320" class="light-only">
+<img src="/mosaic-logo-dark.svg" alt="MOSAIC, the great wave after Hokusai laid in tiles" width="320" class="dark-only">
 
 # About
 

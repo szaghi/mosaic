@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="docs/public/mosaic-logo-alpha-white.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/public/mosaic-logo-alpha-black.png">
-  <img src="docs/public/mosaic-logo-alpha-black.png" alt="MOSAIC logo" width="480">
+  <source media="(prefers-color-scheme: dark)"  srcset="docs/public/mosaic-logo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/public/mosaic-logo.svg">
+  <img src="docs/public/mosaic-logo.svg" alt="MOSAIC, the great wave after Hokusai laid in tiles" width="320">
 </picture>
 
 #### *a vivid mosaic of open scientific literature, assembled in seconds*
