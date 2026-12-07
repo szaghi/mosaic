@@ -141,9 +141,6 @@ export default withMermaid({
     ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/mosaic/apple-touch-icon.png' }],
     ['meta', { name: 'theme-color', content: '#f3ede1', media: '(prefers-color-scheme: light)' }],
     ['meta', { name: 'theme-color', content: '#0a0f18', media: '(prefers-color-scheme: dark)' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
-    ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono&display=swap' }],
   ],
 
   themeConfig: {

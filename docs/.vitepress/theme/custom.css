@@ -3,9 +3,7 @@
    links and the seal. The nine woods of the wave live only in the SVGs. */
 
 :root {
-  --vp-font-family-base: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --vp-font-family-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
-  --mosaic-font-display: 'Shippori Mincho', 'Hiragino Mincho ProN', serif;
+  --mosaic-font-display: var(--sumi-font-display);
 
   --vp-c-bg: #f3ede1;
   --vp-c-bg-alt: #ebe3d3;
@@ -64,8 +62,8 @@
 .VPHero .name,
 .VPNavBarTitle .title {
   font-family: var(--mosaic-font-display);
-  font-weight: 800;
-  letter-spacing: 0.06em;
+  font-weight: var(--sumi-font-display-weight);
+  letter-spacing: var(--sumi-font-display-tracking);
 }
 .VPHero .name .clip { background: none; -webkit-text-fill-color: var(--vp-home-hero-name-color); }
 
